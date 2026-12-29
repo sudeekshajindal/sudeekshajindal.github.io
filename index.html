@@ -27,21 +27,16 @@ a{color:var(--acc)}
 .blank{background:var(--blank);border:1px dashed var(--acc);border-radius:6px;padding:1px 8px;color:var(--ink);font-size:15px}
 :focus-visible{outline:3px solid var(--acc);outline-offset:3px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
-</style>
-</head>
-<body>
 
-<style>
+
 nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
 nav .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:6px 20px;padding:12px max(5vw,16px)}
 nav b{font-family:Archivo;font-weight:800;font-size:18px;margin-right:auto}
 nav a{color:var(--ink);text-decoration:none;font-weight:600;font-size:15px;padding:8px 0}
 nav a:hover{color:var(--acc)}
 @media(max-width:600px){nav .links{display:flex;gap:16px;overflow-x:auto;width:100%}nav .links a{flex:none}}
-</style>
-<nav><div class="wrap"><b>Sudeeksha Jindal</b><div class="links"><a href="#about">About</a> <a href="#research">Research</a> <a href="#experience">Experience</a> <a href="#publications">Publications</a> <a href="#skills">Skills</a> <a href="#contact">Contact</a></div></div></nav>
 
-<style>
+
 .hero{background:var(--deep);color:#f1f2f8}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:center}
 .hero h1{font-size:clamp(40px,6vw,64px);font-weight:800;margin:8px 0 14px}
@@ -50,27 +45,10 @@ nav a:hover{color:var(--acc)}
 .btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
 .btn{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid #ff5a99;color:#fff}
 .btn.solid{background:#ff5a99;color:#151a36}
-.stego{background:#1e2447;border-radius:18px;padding:18px;box-shadow:0 24px 60px rgba(0,0,0,.35)}
-.stego canvas{width:100%;aspect-ratio:1;display:block;border-radius:8px;image-rendering:pixelated}
-.stego .bar{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:12px;font-size:14px;color:#b9bfd6}
-.stego button{min-height:44px;padding:0 16px;border-radius:10px;border:1px solid #ff5a99;background:transparent;color:#fff;font:600 15px "Source Sans 3";cursor:pointer}
-.stego button[aria-pressed=true]{background:#ff5a99;color:#151a36}
-@media(max-width:760px){.hero .wrap{grid-template-columns:1fr}.stego{max-width:420px}}
-</style>
-<header class="band hero" id="top"><div class="wrap">
-  <div>
-    <p class="role">Research Intern · Steganalysis &amp; Machine Learning</p>
-    <h1>Sudeeksha Jindal</h1>
-    <p class="lead">I study how machine-learning models find messages hidden inside images, and what happens to that detection when images get re-compressed on their way across the internet.</p>
-    <div class="btns"><a class="btn solid" href="#research">See my research</a><a class="btn" href="#contact">Get in touch</a></div>
-  </div>
-  <figure class="stego" style="margin:0">
-    <canvas id="px" width="320" height="320" aria-label="Pixel grid that hides the initials S J in its least significant bits"></canvas>
-    <div class="bar"><span id="cap">An ordinary-looking image block…</span><button id="rev" aria-pressed="false">Reveal hidden bits</button></div>
-  </figure>
-</div></header>
+.heroimg{display:block;width:100%;max-width:380px;height:auto;aspect-ratio:3/4;object-fit:cover;object-position:50% 20%;justify-self:center;border-radius:18px;box-shadow:0 24px 60px rgba(0,0,0,.35)}
+@media(max-width:760px){.hero .wrap{grid-template-columns:1fr}.heroimg{max-width:320px}}
 
-<style>
+
 .two{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
 .facts{background:var(--panel);border-radius:16px;padding:22px 24px;align-self:start}
 .facts dl{margin:0;display:grid;gap:14px}
@@ -78,23 +56,8 @@ nav a:hover{color:var(--acc)}
 .facts dd{margin:2px 0 0;font-weight:600}
 .portrait{display:block;width:100%;max-width:300px;aspect-ratio:3/4;object-fit:cover;object-position:50% 20%;border-radius:12px;margin:0 auto 20px}
 @media(max-width:760px){.two{grid-template-columns:1fr}}
-</style>
-<section class="band" id="about"><div class="wrap two">
-  <div>
-    <h2>About me</h2>
-    <p>I'm a student at Walton High School in Marietta, Georgia, and a research intern at Kennesaw State University (KSU), working with a steganalysis research group. My work sits where image forensics meets deep learning: training neural networks to tell clean images from ones carrying hidden data, and testing how well they hold up under real-world conditions like JPEG re-compression.</p>
-    <p>I like research that answers a practical question. Images are re-saved and re-compressed constantly on social platforms, so a detector that only works on pristine files isn't much use. Figuring out where these models break, and why, is what keeps me curious.</p>
-    <p>Outside the lab, I'm a Kathak dancer, and I perform in recitals.</p>
-  </div>
-  <aside class="facts"><img class="portrait" src="headshot.jpg" alt="Sudeeksha Jindal" width="300" height="400"><dl>
-    <div><dt>Current role</dt><dd>Research Intern, KSU</dd></div>
-    <div><dt>Focus</dt><dd>Image steganalysis, deep learning</dd></div>
-    <div><dt>Education</dt><dd>Walton High School</dd></div>
-    <div><dt>Location</dt><dd>Marietta, GA</dd></div>
-  </dl></aside>
-</div></section>
 
-<style>
+
 .alt{background:var(--panel)}
 .proj{background:var(--bg);border:1px solid var(--line);border-radius:18px;padding:clamp(20px,3vw,32px)}
 .tag{display:inline-block;font-size:13px;font-weight:600;color:var(--acc);border:1px solid var(--acc);border-radius:999px;padding:2px 12px;margin-bottom:12px}
@@ -103,66 +66,28 @@ nav a:hover{color:var(--acc)}
 .grid3 h4{margin:0 0 6px;font:700 15px Archivo}
 .grid3 p{margin:0;font-size:16px}
 @media(max-width:760px){.grid3{grid-template-columns:1fr}}
-</style>
-<section class="band alt" id="research"><div class="wrap">
-  <h2>Research</h2>
-  <article class="proj">
-    <span class="tag">Current project</span>
-    <h3>How JPEG re-compression affects ML detection of steganography</h3>
-    <p class="muted" style="margin:8px 0 0">With Nitin Jha, Prateek Paudel and Dr. Parakh · KSU</p>
-    <p>Steganography hides a secret payload inside an ordinary image. Steganalysis tries to detect it. This project asks what happens when a stego image is re-compressed <em>after</em> the message is embedded, as routinely happens online, and how much that weakens modern deep-learning detectors.</p>
-    <div class="grid3">
-      <div><h4>Data</h4><p>ALASKA2, a large benchmark of JPEG cover and stego images.</p></div>
-      <div><h4>Models</h4><p>EfficientNet trained across multiple experimental arms; SRNet from scratch for comparison.</p></div>
-      <div><h4>Compute</h4><p>Multi-GPU training runs on the group's 4× RTX 2080 Ti server.</p></div>
-    </div>
-  </article>
-  <p class="muted" style="margin-top:18px">Add more projects here as your work grows: <span class="blank">Project title · one-line summary</span></p>
-</div></section>
 
-<style>
+
 .tl{list-style:none;margin:0;padding:0;border-left:3px solid var(--acc);display:grid;gap:28px}
 .tl li{padding-left:24px;position:relative}
 .tl li::before{content:"";position:absolute;left:-9px;top:6px;width:15px;height:15px;border-radius:50%;background:var(--bg);border:3px solid var(--acc)}
 .when{font-size:14px;font-weight:600;color:var(--soft);white-space:nowrap}
 .tl ul{margin:8px 0 0;padding-left:20px}
-</style>
-<section class="band" id="experience"><div class="wrap">
-  <h2>Experience</h2>
-  <ol class="tl">
-    <li><div class="when">Jun 2026 – Dec 2027</div><h3>Research Intern · Kennesaw State University</h3><p class="muted" style="margin:4px 0 0">Steganalysis research group</p>
-      <ul><li>Designed and ran deep-learning experiments on the ALASKA2 dataset to measure detector robustness to JPEG re-compression.</li><li>Managed long-running training grids on a shared GPU server, from experiment setup to result analysis.</li><li>Co-wrote a short paper on the findings, submitted to ACMSE 2027.</li></ul></li>
-    <li><div class="when">Walton High School</div><h3>DECA Chapter Officer</h3><p class="muted" style="margin:4px 0 0">Officer in my school's DECA chapter, the business and entrepreneurship organization.</p></li>
-  </ol>
-</div></section>
 
-<style>
+
 .pub{border-top:1px solid var(--line);padding:18px 0;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px 24px;align-items:start}
 .pub:last-child{border-bottom:1px solid var(--line)}
 .status{font-size:13px;font-weight:600;background:var(--blank);color:var(--acc);border-radius:999px;padding:4px 12px;white-space:nowrap}
 @media(max-width:600px){.pub{grid-template-columns:1fr}.status{justify-self:start}}
-</style>
-<section class="band alt" id="publications"><div class="wrap">
-  <h2>Publications</h2>
-  <div class="pub"><div><h3 style="font-size:18px">Effects of post-embedding JPEG re-compression on deep-learning steganalysis</h3><p style="margin:6px 0 0"><b>Jindal</b>, Jha, Paudel, Parakh · ACMSE 2027 (short paper)</p><p class="muted" style="margin:4px 0 0;font-size:15px">Placeholder title: replace with your paper's exact title.</p></div><span class="status">Under review</span></div>
-</div></section>
 
-<style>
+
 .chips{display:flex;flex-wrap:wrap;gap:10px}
 .chips span{border:1px solid var(--line);background:var(--panel);border-radius:999px;padding:6px 14px;font-weight:600;font-size:15px}
 .cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
 .cols h3{margin-bottom:12px}
 @media(max-width:700px){.cols{grid-template-columns:1fr}}
-</style>
-<section class="band" id="skills"><div class="wrap">
-  <h2>Skills &amp; interests</h2>
-  <div class="cols">
-    <div><h3>Technical</h3><div class="chips"><span>Python</span><span>Deep learning</span><span>EfficientNet</span><span>SRNet</span><span>Image forensics</span><span>Remote GPU servers</span><span>Linux terminal</span><span>VS Code</span><span>LaTeX / Overleaf</span><span>Research writing</span></div></div>
-    <div><h3>Beyond the lab</h3><div class="chips"><span>Kathak dance</span><span>Stage recitals</span><span>Costume design</span></div><p class="muted">I train in Kathak, a classical Indian dance form, and perform in formal recitals.</p></div>
-  </div>
-</div></section>
 
-<style>
+
 .contact{background:var(--deep);color:#f1f2f8}
 .contact .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:16px;margin-top:8px}
 .contact .cards div{background:#1e2447;border-radius:14px;padding:18px 20px}
@@ -170,61 +95,200 @@ nav a:hover{color:var(--acc)}
 .contact dd{margin:4px 0 0;font-weight:600;overflow-wrap:anywhere}
 .contact .blank{background:#2a1530;color:#fff;border-color:#ff5a99}
 footer{padding:20px max(5vw,16px);font-size:14px;color:#8d93ab;background:var(--deep);border-top:1px solid #262c55;text-align:center}
+
+.page[hidden]{display:none}
+nav a[aria-current=page]{color:var(--acc);box-shadow:0 2px 0 #b88a2e}
+.cards2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.card{background:var(--bg);border:1px solid var(--line);border-top:3px solid #b88a2e;border-radius:16px;padding:20px 22px}
+@media(max-width:700px){.cards2{grid-template-columns:1fr}}
+.contact .row{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+button.btn{background:transparent;font:600 16px "Source Sans 3",sans-serif;cursor:pointer}
+dialog{border:1px solid var(--line);border-radius:16px;background:var(--bg);color:var(--ink);width:min(480px,92vw);padding:24px}
+dialog::backdrop{background:rgba(10,12,24,.65)}
+dialog label{display:block;font-weight:600;margin-top:12px}
+dialog input,dialog textarea{width:100%;font:inherit;padding:10px;border-radius:8px;border:1px solid var(--line);background:var(--panel);color:var(--ink)}
+.act{min-height:44px;padding:0 18px;border-radius:10px;border:1px solid var(--acc);background:transparent;color:var(--ink);font:600 15px "Source Sans 3",sans-serif;cursor:pointer}
+.act[aria-current=step]{background:var(--acc);color:var(--bg)}
+.ctl{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+.pics{display:flex;flex-wrap:wrap;gap:16px}
+.pics figure{margin:0;flex:1 1 220px;max-width:300px}
+.pics canvas{width:100%;border-radius:10px;image-rendering:pixelated}
+meter{width:100%;height:28px}
 </style>
+</head>
+<body>
+<nav><div class="wrap"><b>Sudeeksha Jindal</b><div class="links"><a href="#home" data-p="home">Home</a> <a href="#research" data-p="research">Research &amp; Experience</a></div></div></nav>
+
+<main class="page" id="page-home">
+<header class="band hero"><div class="wrap">
+  <div>
+    <p class="role">Class of 2028 Student at Walton High School | Computer Science Intern at Kennesaw State University</p>
+    <h1>Sudeeksha Jindal</h1>
+    <p class="role">Marietta, Georgia</p>
+    <p class="lead">I research cybersecurity and multimodal steganography, and I am the first author of a short paper submitted to ACMSE. Beyond the lab, I serve as a DECA chapter officer and draw discipline and creativity from classical performing arts.</p>
+    <div class="btns"><a class="btn solid" href="#research">Research &amp; Experience</a><button class="btn" data-go="contact">Contact</button></div>
+  </div>
+  <img class="heroimg" src="headshot.jpg" alt="Sudeeksha Jindal" width="300" height="400">
+</div></header>
+
+<section class="band" id="about"><div class="wrap">
+  <h2>About me</h2>
+  <p>I like asking what can be hidden in ordinary things, and how we would know. That curiosity drives my work in security and machine learning. DECA has taught me to lead and communicate clearly, and the performing arts have taught me that precision comes from practice.</p>
+  <div class="cards2">
+    <div class="card"><h3>Education &amp; Leadership</h3><p>Walton High School, Marietta, GA<br>Expected graduation: May 2028<br>DECA Chapter Officer</p></div>
+    <div class="card"><h3>Current Role</h3><p>Computer Science Intern, Kennesaw State University (KSU)<br>Researching cybersecurity and multimodal steganography in the Quantum Information Lab environment.</p></div>
+  </div>
+</div></section>
+
+<section class="band alt" id="hobbies"><div class="wrap">
+  <h2>Beyond the Lab</h2>
+  <div class="cards2">
+    <div class="card"><h3>Kathak</h3><p class="muted">Training since 2019</p><p>Classical Indian dance built on intricate footwork, rhythm (taal), spins and storytelling.</p></div>
+    <div class="card"><h3>Singing</h3><p>Vocal music and performance.</p></div>
+  </div>
+</div></section>
+
 <section class="band contact" id="contact"><div class="wrap">
   <h2>Contact</h2>
-  <p style="color:#dfe2ee;max-width:36em">I'm always happy to talk about steganalysis, image forensics or research opportunities.</p>
   <dl class="cards">
     <div><dt>Email</dt><dd><a href="mailto:sudeeksha.jindal@gmail.com" style="color:#ff8fbb">sudeeksha.jindal@gmail.com</a></dd></div>
     <div><dt>Phone</dt><dd><a href="tel:+14099742325" style="color:#ff8fbb">409-974-2325</a></dd></div>
-    <div><dt>LinkedIn</dt><dd><span class="blank">Add your profile link</span></dd></div>
-    <div><dt>GitHub</dt><dd><span class="blank">Add your profile link</span></dd></div>
-    <div><dt>CV / Résumé</dt><dd><span class="blank">Add a link to your CV</span></dd></div>
   </dl>
+  <div class="row">
+    <button class="btn" id="copy">Copy Email</button>
+    <button class="btn solid" id="open">Send a Message</button>
+    <a class="btn" href="https://www.linkedin.com/in/sudeeksha-jindal-15b71b3a0" target="_blank" rel="noopener">LinkedIn</a>
+    <a class="btn" href="https://github.com/sudeekshajindal" target="_blank" rel="noopener">GitHub</a>
+  </div>
 </div></section>
-<footer>© 2026 Sudeeksha Jindal</footer>
+</main>
+
+<main class="page" id="page-research" hidden>
+<section class="band alt"><div class="wrap">
+  <h1>Research &amp; Experience</h1>
+  <article class="proj" style="margin-top:24px">
+    <span class="tag">ACMSE Short Paper · Submitted, under review</span>
+    <h3>Manuscript under review: machine-learning steganalysis</h3>
+    <p class="muted">First Author: Sudeeksha Jindal</p>
+    <p>A short paper on how machine-learning methods detect hidden data in images. More details after review.</p>
+  </article>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <h2>Experience</h2>
+  <ol class="tl">
+    <li><div class="when">Jun 2026 – Dec 2027</div><h3>Computer Science Intern · Kennesaw State University</h3><p class="muted">Marietta, GA · Cybersecurity and multimodal steganography</p>
+      <ul><li>Run Python experiments evaluating learned steganalysis detectors.</li><li>Work with the BOSSbase and ALASKA image datasets, using Kaggle.</li><li>Study detector robustness under post-embedding JPEG re-compression.</li><li>Collaborate with a research lab team and contribute to technical writing.</li></ul></li>
+    <li><div class="when">Walton High School · Class of May 2028</div><h3>DECA Chapter Officer</h3><p class="muted">Chapter leadership, communication and competition preparation.</p></li>
+  </ol>
+</div></section>
+
+<section class="band alt"><div class="wrap">
+  <h2>Research core themes</h2>
+  <div class="grid3">
+    <div class="card"><h4>Multimodal Steganography</h4><p>Hiding information across media types while preserving perceptual quality.</p></div>
+    <div class="card"><h4>Learned Steganalysis</h4><p>Studying how machine-learning detectors identify hidden payloads.</p></div>
+    <div class="card"><h4>Post-Embedding Robustness &amp; Cybersecurity</h4><p>Testing how real-world processing such as JPEG re-compression changes detection behavior.</p></div>
+  </div>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <h2>See it: no equations required</h2>
+  <div class="proj">
+    <div class="ctl" id="steps"></div>
+    <p id="say" aria-live="polite"></p>
+    <p id="qrow"><label>JPEG quality: <b id="qv">75</b> <input type="range" id="q" min="30" max="100" value="75"></label></p>
+    <div class="pics" id="pics"><figure><canvas id="c1" width="192" height="192"></canvas><figcaption id="f1"></figcaption></figure><figure id="fig2"><canvas id="c2" width="192" height="192"></canvas><figcaption id="f2"></figcaption></figure></div>
+    <div id="det"><meter min="0" max="1" value="0.65" aria-label="Illustrative suspicion score"></meter><p class="muted">Illustration only, not a trained model and not research results.</p></div>
+    <div class="ctl"><button class="act" id="back">Back</button><button class="act" id="next">Next</button></div>
+    <p class="muted">Simplified teaching example. Real steganography and detection methods are more sophisticated.</p>
+  </div>
+</div></section>
+
+<section class="band alt"><div class="wrap">
+  <h2>Skills</h2>
+  <div class="cols">
+    <div><h3>Cybersecurity &amp; Steganography</h3><div class="chips"><span>Python</span><span>Steganography</span><span>Steganalysis</span><span>JPEG compression analysis</span><span>Deep learning</span><span>EfficientNet</span><span>SRNet</span><span>Image forensics</span></div></div>
+    <div><h3>Research &amp; Technical Writing</h3><div class="chips"><span>Experimental evaluation</span><span>Kaggle</span><span>BOSSbase</span><span>ALASKA</span><span>Academic writing</span><span>LaTeX / Overleaf</span><span>Remote GPU servers</span><span>Linux terminal</span><span>VS Code</span></div></div>
+    <div><h3>Leadership (DECA)</h3><div class="chips"><span>Chapter leadership</span><span>Communication</span><span>Competition preparation</span></div></div>
+    <div><h3>Performing Arts</h3><div class="chips"><span>Kathak</span><span>Vocals</span><span>Stage recitals</span><span>Costume design</span></div></div>
+  </div>
+</div></section>
+</main>
+
+<dialog id="dlg" aria-labelledby="dt"><h3 id="dt">Send a message</h3>
+<form id="msg">
+<label>Name<input name="n" required></label>
+<label>Email<input name="e" type="email" required></label>
+<label>Subject<input name="s" required></label>
+<label>Message<textarea name="m" rows="4" required></textarea></label>
+<div class="ctl"><button class="act" type="submit">Open email draft</button><button class="act" type="button" id="close">Close</button></div>
+</form></dialog>
+<footer>© 2026 Sudeeksha Jindal · Marietta, Georgia</footer>
 
 <script>
-{
-const c=document.getElementById('px'),x=c.getContext('2d'),btn=document.getElementById('rev'),cap=document.getElementById('cap');
-const N=16,S=c.width/N;
-// "SJ" hidden as a 16x16 bitmask
-const mask=[
-"................",
-"................",
-"..####....####..",
-".#....#.....#...",
-".#..........#...",
-"..##........#...",
-"....##......#...",
-"......#.....#...",
-".#....#.#...#...",
-"..####...###....",
-"................",
-"................",
-"................",
-"................",
-"................",
-"................"];
-let seed=7;const rnd=()=>(seed=(seed*16807)%2147483647)/2147483647;
-const base=[];
-for(let r=0;r<N;r++)for(let k=0;k<N;k++){const g=Math.sin(r*.35)+Math.cos(k*.3)+rnd()*.8;base.push(g)}
-let shown=false;
-function draw(){
-  for(let r=0;r<N;r++)for(let k=0;k<N;k++){
-    const v=base[r*N+k],hid=mask[r-2]?.[k]==='#';
-    const h=215+v*12,l=38+v*9;
-    if(shown&&hid)x.fillStyle='#ff5a99';
-    else if(shown)x.fillStyle=`hsl(${h} 18% ${Math.max(14,l-22)}%)`;
-    else x.fillStyle=`hsl(${h} 40% ${l}%)`;
-    x.fillRect(k*S,r*S,S,S);
-  }
-  x.strokeStyle='rgba(255,255,255,.07)';x.lineWidth=1;
-  for(let i=0;i<=N;i+=8){x.beginPath();x.moveTo(i*S,0);x.lineTo(i*S,c.height);x.moveTo(0,i*S);x.lineTo(c.width,i*S);x.stroke()}
+const $=id=>document.getElementById(id);
+function route(){
+  const h=location.hash.slice(1), p=h==='research'?'research':'home';
+  $('page-home').hidden=p!=='home'; $('page-research').hidden=p!=='research';
+  document.querySelectorAll('nav a').forEach(a=>a.toggleAttribute('aria-current',false));
+  document.querySelector('nav a[data-p='+p+']').setAttribute('aria-current','page');
+  const t=h!=='home'&&h!=='research'&&$(h);
+  if(t)t.scrollIntoView(); else scrollTo({top:0,behavior:'instant'});
 }
-btn.addEventListener('click',()=>{shown=!shown;btn.setAttribute('aria-pressed',shown);btn.textContent=shown?'Hide again':'Reveal hidden bits';cap.textContent=shown?'…carrying a hidden payload.':'An ordinary-looking image block…';draw()});
-draw();
+addEventListener('hashchange',route); route();
+document.querySelector('[data-go]').onclick=()=>$('contact').scrollIntoView();
+$('copy').onclick=async e=>{
+  const b=e.target, m='sudeeksha.jindal@gmail.com';
+  try{await navigator.clipboard.writeText(m);b.textContent='Copied!'}catch{b.textContent=m}
+  setTimeout(()=>b.textContent='Copy Email',2000);
+};
+$('open').onclick=()=>$('dlg').showModal();
+$('close').onclick=()=>$('dlg').close();
+$('msg').onsubmit=e=>{
+  e.preventDefault(); const f=new FormData(e.target);
+  location.href='mailto:sudeeksha.jindal@gmail.com?subject='+encodeURIComponent(f.get('s'))+'&body='+encodeURIComponent(f.get('m')+'\n\nFrom: '+f.get('n')+' ('+f.get('e')+')');
+};
+
+// explainer
+const W=192, ctx=id=>$(id).getContext('2d',{willReadFrequently:true});
+const work=document.createElement('canvas'); work.width=work.height=W;
+const w=work.getContext('2d',{willReadFrequently:true});
+for(let y=0;y<W;y+=8)for(let x=0;x<W;x+=8){w.fillStyle=`hsl(${(x+y)%360} 60% ${35+(x*y/64)%30}%)`;w.fillRect(x,y,8,8)}
+w.fillStyle='#e8b54a';w.beginPath();w.arc(96,96,42,0,7);w.fill();
+const cover=w.getImageData(0,0,W,W), stego=new ImageData(new Uint8ClampedArray(cover.data),W,W), bits=[];
+for(let i=1;i<stego.data.length;i+=4){const b=Math.random()<.5?1:0;bits.push(b);stego.data[i]=(stego.data[i]&254)|b}
+w.putImageData(stego,0,0);
+function diff(a,b){const d=new ImageData(W,W);for(let i=0;i<a.data.length;i+=4){for(let k=0;k<3;k++)d.data[i+k]=Math.abs(a.data[i+k]-b.data[i+k])*(step===1?255:12);d.data[i+3]=255}return d}
+const names=['Cover image','Hide data','JPEG re-compression','Detector'];
+const text=['Start with an ordinary image, called the cover.','A random message is hidden in the smallest bit of the green values. It looks the same, so the difference is amplified on the right.','Saving as JPEG again changes pixel values and damages the hidden bits. Move the slider to compare.','A detector looks for statistical traces and outputs a suspicion score.'];
+let step=0;
+names.forEach((n,i)=>{const b=document.createElement('button');b.className='act';b.textContent=(i+1)+'. '+n;b.onclick=()=>{step=i;show()};$('steps').append(b)});
+function show(){
+  [...$('steps').children].forEach((b,i)=>b.toggleAttribute('aria-current',false)); $('steps').children[step].setAttribute('aria-current','step');
+  $('say').textContent=text[step]; $('qrow').hidden=step!==2; $('det').hidden=step!==3; $('pics').hidden=step===3;
+  $('fig2').hidden=step===0; $('back').disabled=step===0; $('next').disabled=step===3;
+  if(step===0){ctx('c1').putImageData(cover,0,0);$('f1').textContent='Cover'}
+  if(step===1){ctx('c1').putImageData(stego,0,0);ctx('c2').putImageData(diff(cover,stego),0,0);$('f1').textContent='With hidden data';$('f2').textContent='Difference (amplified)'}
+  if(step===2)jpeg();
 }
+function jpeg(){
+  const q=$('q').value; $('qv').textContent=q;
+  const im=new Image();
+  im.onload=()=>{
+    if(step!==2||q!==$('q').value)return;
+    const c=ctx('c1'); c.drawImage(im,0,0); const out=c.getImageData(0,0,W,W);
+    let same=0; bits.forEach((b,i)=>{if((out.data[i*4+1]&1)===b)same++});
+    ctx('c2').putImageData(diff(stego,out),0,0);
+    $('f1').textContent='Re-saved at quality '+q;
+    $('f2').textContent=Math.round(100*same/bits.length)+'% of hidden bits still match (about 50% is no better than chance)';
+  };
+  im.src=work.toDataURL('image/jpeg',q/100);
+}
+$('q').oninput=jpeg;
+$('back').onclick=()=>{step--;show()};
+$('next').onclick=()=>{step++;show()};
+show();
 </script>
 </body>
 </html>
